@@ -6,41 +6,41 @@ Python (3.10.14) was used as a language for this research, and used packages wer
 
 ML_env1/
 - CO_bond
- - ML
-   - Combination_search:
+   - ML
+     - Combination_search:
 
-     Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
+       Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
   
-   - Model_comparison:
+     - Model_comparison:
 
-     Code and results of investigations comparing ML models.
+       Code and results of investigations comparing ML models.
   
-   - RC_only:
+     - RC_only:
 
-     Code and results of ML using only rate constants as descriptors.
+       Code and results of ML using only rate constants as descriptors.
   
-   - wo_RC:
+     - wo_RC:
 
-     Code and results of ML using descriptors excluding rate constants.
+       Code and results of ML using descriptors excluding rate constants.
      
- - SHAP:
+   - SHAP:
 
-   Code and results of SHAP for analysing feature contributions.
+     Code and results of SHAP for analysing feature contributions.
    
 - radical_addition
-  - ML
-   - Combination_search:
+   - ML
+     - Combination_search:
 
-     Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
+       Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
   
-   - RC_only:
+     - RC_only:
 
-     Code and results of ML using only rate constants as descriptors.
+       Code and results of ML using only rate constants as descriptors.
   
-   - wo_RC:
+     - wo_RC:
 
-     Code and results of ML using descriptors excluding rate constants.
+       Code and results of ML using descriptors excluding rate constants.
      
- - SHAP:
+   - SHAP:
 
-   Code and results of SHAP for analysing feature contributions.
+     Code and results of SHAP for analysing feature contributions.
