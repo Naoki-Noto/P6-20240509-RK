@@ -8,17 +8,39 @@ ML_env1/
 - CO_bond
  - ML
    - Combination_search:
+
      Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
   
    - Model_comparison:
+
      Code and results of investigations comparing ML models.
   
    - RC_only:
+
      Code and results of ML using only rate constants as descriptors.
   
    - wo_RC:
+
      Code and results of ML using descriptors excluding rate constants.
      
- - SHAP
+ - SHAP:
+
+   Code and results of SHAP for analysing feature contributions.
    
 - radical_addition
+  - ML
+   - Combination_search:
+
+     Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
+  
+   - RC_only:
+
+     Code and results of ML using only rate constants as descriptors.
+  
+   - wo_RC:
+
+     Code and results of ML using descriptors excluding rate constants.
+     
+ - SHAP:
+
+   Code and results of SHAP for analysing feature contributions.
