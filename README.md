@@ -6,7 +6,7 @@ Python (3.10.14) was used as a language for this research, and used packages wer
 
 ML_env1/
 - CO_bond
-   - ML
+   - ML :
      - Combination_search :
 
        Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
@@ -28,7 +28,7 @@ ML_env1/
      Code and results of SHAP for analysing feature contributions.
    
 - radical_addition
-   - ML
+   - ML :
      - Combination_search :
 
        Code and results of investigations into the effect of incorporating various descriptors into rate constant-based descriptors.
